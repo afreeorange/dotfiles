@@ -20,6 +20,7 @@ rust = "latest"
 starship = "latest"
 tree-sitter = "latest"
 uv = "latest"
+jq = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["python"]
