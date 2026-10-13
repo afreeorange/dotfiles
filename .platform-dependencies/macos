@@ -20,7 +20,7 @@ brew "aom"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
 # Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
+brew "openssl@3", link: true
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Bourne-Again SHell, a UNIX command interpreter
@@ -287,20 +287,16 @@ brew "wxwidgets"
 brew "xsv"
 # Yet Another Dotfiles Manager
 brew "yadm"
-# Download YouTube videos from the command-line
-brew "youtube-dl"
 # General-purpose lossless data-compression library
 brew "zlib"
-# Fast static site generator in a single binary with everything built-in
-brew "zola"
 # Localstack cli packaged using pyinstaller
 brew "localstack/tap/localstack-cli", link: false, trusted: true
 # Image editor focused on simplicity
 cask "acorn"
 # Get the battery level of all your devices on your Mac.
 cask "lihaoyun6/tap/airbattery", trusted: true
-# Application launcher and productivity software
-cask "alfred"
+# Multi-track audio editor and recorder
+cask "audacity"
 cask "boring-notch"
 # E-books management software
 cask "calibre"
@@ -352,8 +348,6 @@ cask "ngrok"
 cask "postman"
 # Archive manager for data compression and backups
 cask "rar"
-# Remote desktop application focusing on security
-cask "realvnc-connect-viewer"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
 # Screen recorder with audio
@@ -380,8 +374,6 @@ cask "visual-studio-code"
 cask "vlc"
 # Native desktop client for WhatsApp
 cask "whatsapp"
-# Comic reader
-cask "yacreader"
 # Video communication and virtual meeting platform
 cask "zoom"
 vscode "adamsome.vscode-theme-gruvbox-minor"
@@ -390,6 +382,7 @@ vscode "albymor.increment-selection"
 vscode "ambooth.git-rename"
 vscode "anseki.vscode-color"
 vscode "anthropic.claude-code"
+vscode "asmraihan.vivid-black"
 vscode "ban.spellright"
 vscode "betterthantomorrow.joyride"
 vscode "biomejs.biome"
@@ -398,7 +391,6 @@ vscode "bradlc.vscode-tailwindcss"
 vscode "cardinal90.multi-cursor-case-preserve"
 vscode "charliermarsh.ruff"
 vscode "circleci.circleci"
-vscode "codeium.codeium"
 vscode "dbaeumer.vscode-eslint"
 vscode "dejmedus.tailwind-sorter"
 vscode "editorconfig.editorconfig"
@@ -433,16 +425,16 @@ vscode "ms-vscode.sublime-keybindings"
 vscode "ms-vscode.wasm-wasi-core"
 vscode "ms-vscode.wordcount"
 vscode "njpwerner.autodocstring"
-vscode "openai.chatgpt"
 vscode "oven.bun-vscode"
-vscode "oxc.oxc-vscode"
+vscode "phil294.search-plusplus"
 vscode "redhat.vscode-xml"
 vscode "romanpeshkov.vscode-text-tables"
 vscode "ronnidc.nunjucks"
 vscode "rust-lang.rust-analyzer"
 vscode "rvest.vs-code-prettier-eslint"
+vscode "ryu1kn.edit-with-shell"
 vscode "samuelcolvin.jinjahtml"
-vscode "shakram02.bash-beautify"
+vscode "sdras.night-owl"
 vscode "stevencl.adddoccomments"
 vscode "stkb.rewrap"
 vscode "sumneko.lua"
@@ -453,7 +445,6 @@ vscode "teabyii.ayu"
 vscode "timonwong.shellcheck"
 vscode "tooark.ark-format-shell"
 vscode "unifiedjs.vscode-mdx"
-vscode "vitest.explorer"
 vscode "waderyan.gitblame"
 vscode "wayou.vscode-todo-highlight"
 vscode "xabikos.javascriptsnippets"
