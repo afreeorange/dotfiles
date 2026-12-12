@@ -185,8 +185,6 @@ brew "libraw"
 brew "libxml2"
 # X.Org: X Toolkit Intrinsics library
 brew "libxt"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3", link: true
 # CLI for SQLite Databases with auto-completion and syntax highlighting
 brew "litecli"
 # LLM inference in C/C++
@@ -225,6 +223,8 @@ brew "pmix"
 brew "open-mpi"
 # Implementation of the OpenAL 3D audio API
 brew "openal-soft"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3", link: true
 # Swiss-army knife of markup format conversion
 brew "pandoc"
 # CLI for Postgres with auto-completion and syntax highlighting
