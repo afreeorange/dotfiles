@@ -22,6 +22,12 @@ Write the simplest and most canonical possible code. No cleverness until explici
 
 When fixing bugs or implementing features, make targeted changes only. Do not refactor, rename, or restructure code beyond what's needed for the task. Avoid removing existing functionality unless explicitly asked.
 
+When you write comments in JavaScript or TypeScript files, they must not exceed 79 columns. Prefer comments like this:
+
+/**
+Lorem ipsum
+*/
+
 ### Tests and Builds
 
 Do not write tests until asked. Do not run tests or builds until confirming with me. Do not start headless instances.
