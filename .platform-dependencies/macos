@@ -79,6 +79,8 @@ brew "duckdb"
 brew "editorconfig"
 # Run arbitrary commands when files change
 brew "entr"
+# Validate EPUB files, version 2.0 and later
+brew "epubcheck"
 # Extremely fast JavaScript bundler and minifier
 brew "esbuild"
 # Perl lib for reading and writing EXIF metadata
