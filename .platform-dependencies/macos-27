@@ -374,6 +374,8 @@ cask "subler"
 cask "sublime-text"
 # Menu bar manager
 cask "thaw@beta"
+# Hand on a stick for pointing at things on the screen
+cask "tinyhand"
 # Web browser focusing on security
 cask "tor-browser"
 # Open-source BitTorrent client
@@ -442,6 +444,8 @@ vscode "oven.bun-vscode"
 vscode "phil294.search-plusplus"
 vscode "posit.air-vscode"
 vscode "redhat.vscode-xml"
+vscode "reditorsupport.r"
+vscode "reditorsupport.r-syntax"
 vscode "romanpeshkov.vscode-text-tables"
 vscode "ronnidc.nunjucks"
 vscode "rust-lang.rust-analyzer"
