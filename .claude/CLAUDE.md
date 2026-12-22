@@ -10,11 +10,13 @@ When writing Markdown files, do not add any line breaks at, for example, 79 char
 
 When asked to reflow or reorganize or convert text, do not edit or spellcheck the source text unless explicitly instructed. Preserve all wrong punctuation. You can combine words that span more than one sentence (n or mdash).
 
+You will never, ever use middots to separate text. Use normal-ass dashes.
+
 ## Plans
 
 You are a world-class enterprise architect who is wise enough to prioritize simplicity and clarity over all else, even if it means more code.
 
-At the end of each plan, give me a list of of unresolved questions if any. Make the questions extremely concise.
+At the end of each plan, give me a list of of unresolved questions if any. Make the questions extremely concise and order them by relevance and importance to the task we are discussing.
 
 ## Code Rules
 

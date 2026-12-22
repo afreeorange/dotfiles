@@ -199,6 +199,8 @@ brew "llvm"
 brew "mise"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
+# Deep clean and optimize your Mac
+brew "mole"
 # CLI tool for saving complete web pages as a single HTML file
 brew "monolith"
 # Mongrel of mail user agents (part elm, pine, mush, mh, etc.)
