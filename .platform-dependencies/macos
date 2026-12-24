@@ -199,6 +199,8 @@ brew "llvm"
 brew "mise"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
+# Deep clean and optimize your Mac
+brew "mole"
 # CLI tool for saving complete web pages as a single HTML file
 brew "monolith"
 # Mongrel of mail user agents (part elm, pine, mush, mh, etc.)
@@ -374,6 +376,8 @@ cask "subler"
 cask "sublime-text"
 # Menu bar manager
 cask "thaw@beta"
+# Hand on a stick for pointing at things on the screen
+cask "tinyhand"
 # Web browser focusing on security
 cask "tor-browser"
 # Open-source BitTorrent client
@@ -442,6 +446,8 @@ vscode "oven.bun-vscode"
 vscode "phil294.search-plusplus"
 vscode "posit.air-vscode"
 vscode "redhat.vscode-xml"
+vscode "reditorsupport.r"
+vscode "reditorsupport.r-syntax"
 vscode "romanpeshkov.vscode-text-tables"
 vscode "ronnidc.nunjucks"
 vscode "rust-lang.rust-analyzer"
@@ -467,6 +473,7 @@ vscode "yzhang.dictionary-completion"
 vscode "yzhang.markdown-all-in-one"
 go "cmd/go"
 go "cmd/gofmt"
+cargo "vtracer-cli"
 npm "http-server"
 npm "imageoptim-cli"
 npm "lr-http-server"
