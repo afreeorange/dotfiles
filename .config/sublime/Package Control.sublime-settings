@@ -2,8 +2,6 @@
 	"bootstrapped": true,
 	"in_process_packages":
 	[
-		"LSP-rust-analyzer",
-		"MarkdownEditing",
 	],
 	"installed_packages":
 	[
