@@ -34,7 +34,7 @@ hs() {
     echo "Using this as root: $WORKING_DIR"
     echo "Starting server at"
     echo "http://127.0.0.1:8080"
-    echo "─────────────────────────────────────────────────────────────────"
+    draw_line ─
 
     caddy file-server \
     --browse \
