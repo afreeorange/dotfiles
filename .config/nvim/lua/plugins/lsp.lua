@@ -70,6 +70,7 @@ return {
       "hrsh7th/cmp-nvim-lsp",
       "hrsh7th/cmp-buffer",
       "hrsh7th/cmp-path",
+      "hrsh7th/cmp-omni",
       "L3MON4D3/LuaSnip",
       "saadparwaiz1/cmp_luasnip",
     },
@@ -111,6 +112,16 @@ return {
           { name = "luasnip", priority = 750 },
           { name = "buffer", priority = 500 },
           { name = "path", priority = 250 },
+        }),
+      })
+
+      -- VimTeX completions (cites, refs, commands) come via omnifunc
+      cmp.setup.filetype("tex", {
+        sources = cmp.config.sources({
+          { name = "omni" },
+          { name = "luasnip" },
+          { name = "buffer" },
+          { name = "path" },
         }),
       })
     end,

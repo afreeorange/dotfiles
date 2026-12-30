@@ -319,5 +319,48 @@ return {
       }
       require('telescope').load_extension('fzf')
     end
-  }
+  },
+
+  -- LaTeX
+  {
+    "NvimTeX/vimtex",
+    lazy = false,
+    init = function()
+      vim.g.vimtex_view_method = "skim"
+
+      local group = vim.api.nvim_create_augroup("vimtex_config", {})
+
+      -- Auto-compile on open, continuous mode rebuilds on save
+      vim.api.nvim_create_autocmd("User", {
+        group = group,
+        pattern = "VimtexEventInitPost",
+        command = "VimtexCompile",
+      })
+
+      -- Remove aux files on quit
+      vim.api.nvim_create_autocmd("User", {
+        group = group,
+        pattern = "VimtexEventQuit",
+        command = "VimtexClean",
+      })
+
+      -- Format on save
+      vim.api.nvim_create_autocmd("BufWritePre", {
+        group = group,
+        pattern = "*.tex",
+        callback = function()
+          local lines = vim.api.nvim_buf_get_lines(0, 0, -1, false)
+          local out = vim.fn.systemlist({
+            "latexindent", "-g", "/dev/null", "-y=defaultIndent: '  '",
+          }, lines)
+          if vim.v.shell_error ~= 0 or vim.deep_equal(lines, out) then
+            return
+          end
+          local view = vim.fn.winsaveview()
+          vim.api.nvim_buf_set_lines(0, 0, -1, false, out)
+          vim.fn.winrestview(view)
+        end,
+      })
+    end,
+  },
 }
